@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/riskmentor.com.au.ico",
     "slug": "risk-mentor-website",
     "status": "up",
-    "uptime": "51.62%",
+    "uptime": "51.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 1464,
-    "timeDay": 1707,
-    "timeWeek": 1679,
-    "timeMonth": 1695,
-    "timeYear": 1326,
+    "timeDay": 1511,
+    "timeWeek": 1636,
+    "timeMonth": 1693,
+    "timeYear": 1327,
     "dailyMinutesDown": {
       "2026-06-29": 37
     }
@@ -31,10 +31,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 847,
-    "timeDay": 861,
-    "timeWeek": 786,
-    "timeMonth": 793,
-    "timeYear": 842,
+    "timeDay": 806,
+    "timeWeek": 779,
+    "timeMonth": 792,
+    "timeYear": 841,
     "dailyMinutesDown": {
       "2026-06-29": 30
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 751,
-    "timeDay": 796,
-    "timeWeek": 700,
-    "timeMonth": 717,
-    "timeYear": 744,
+    "time": 752,
+    "timeDay": 631,
+    "timeWeek": 697,
+    "timeMonth": 713,
+    "timeYear": 743,
     "dailyMinutesDown": {}
   },
   {
@@ -68,11 +68,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1244,
-    "timeDay": 1498,
-    "timeWeek": 1414,
-    "timeMonth": 1456,
-    "timeYear": 1317,
+    "time": 1245,
+    "timeDay": 1448,
+    "timeWeek": 1399,
+    "timeMonth": 1453,
+    "timeYear": 1318,
     "dailyMinutesDown": {
       "2026-06-29": 23
     }
@@ -89,9 +89,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 596,
-    "timeDay": 544,
-    "timeWeek": 552,
-    "timeMonth": 569,
+    "timeDay": 518,
+    "timeWeek": 551,
+    "timeMonth": 563,
     "timeYear": 600,
     "dailyMinutesDown": {}
   }
